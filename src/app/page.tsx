@@ -224,7 +224,7 @@ export default function Home() {
 
       {/* ✏️ Update Section */}
       <div className="space-y-2 border border-yellow-200 dark:border-yellow-800 p-4 rounded bg-yellow-50 dark:bg-yellow-950">
-        <h2 className="font-semibold text-lg">✏️ Update User</h2>
+        <h2 className="font-semibold text-lg">✏️ Update User by ID</h2>
         <input
           type="text"
           placeholder="User ID"
